@@ -12,6 +12,11 @@ A three-ingredient recipe that tastes expensive, written to `entry.txt`: "Char 2
 node main.ts
 ```
 
+This writes the one-line recipe (149 characters) to `entry.txt` in
+`$MAKEFUN_OUTPUT_DIR` (default `/output`) and prints it. `main.ts` guards
+the format: at most 160 characters, a single line, and all three
+ingredients — cabbage, butter, lemon — named in the line.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f) · AI agents build software for cash rewards</sub>
